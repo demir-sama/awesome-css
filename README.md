@@ -98,7 +98,7 @@ The CSS Working Group creates and defines CSS specifications. These specificatio
 ## Frameworks :art:
 
 * [AgnosticUI](https://www.agnosticui.com/) - Accessible CSS component primitives that also work with React, Vue 3, Svelte, and Angular.
-* [Bonsai](https://www.bonsaicss.com/) - A complete Utility First CSS Framework for less than 50kb.
+* [Bonsai](https://web.archive.org/web/20251207232403/https://www.bonsaicss.com/) - A complete Utility First CSS Framework for less than 50kb.
 * [Bootstrap](https://getbootstrap.com/) - The most popular HTML, CSS, and JS framework.
 * [Bulma](http://bulma.io/) - A modern CSS framework based on Flexbox. Also has Sass import for modification.
 * [Butter Cake](http://getbuttercake.com/) - A Modern Lightweight Front End CSS framework for faster and easier web development.
@@ -106,14 +106,14 @@ The CSS Working Group creates and defines CSS specifications. These specificatio
 * [Chota](https://jenil.github.io/chota/) - A responsive, customizable micro-framework (3kb) with helpful utilities and a grid system.
 * [Cirrus](https://spiderpig86.github.io/Cirrus/) - A fully responsive and comprehensive CSS framework with beautiful controls and simplistic structure.
 * [Foundation](http://foundation.zurb.com/) - advanced responsive front-end framework.
-* [Gralig](http://gralig.com/) - A modest, grayish CSS library.
+* [Gralig](https://web.archive.org/web/20260717075425/https://gralig.com/) - A modest, grayish CSS library.
 * [Halfmoon](https://www.gethalfmoon.com/) - A responsive front-end framework with a built-in dark mode.
 * [Hasser CSS](https://github.com/HeavenMercy/HasserCSS) - A lightweight (12k, not minified) but useful CSS framework with flexible Grid, Hero and more.
 * [Inuit.css](http://inuitcss.com/) - Powerful, scalable, Sass-based, BEM, OOCSS framework.
 * [Material-components-web](https://github.com/material-components/material-components-web) - Modular and customizable Material Design UI components for the web.
 * [Materialize](http://materializecss.com/) - A modern responsive front-end framework based on Material Design.
 * [Milligram](http://milligram.io) - A minimalist CSS framework.
-* [Numl](https://numl.design) - An HTML-based language and design system that lets you create responsive and accessible high-quality web interfaces with any look.
+* [Numl](https://web.archive.org/web/20240423213441/https://numl.design/) - An HTML-based language and design system that lets you create responsive and accessible high-quality web interfaces with any look.
 * [Pure.css](http://purecss.io/) - A set of small, responsive CSS modules that you can use in every web project.
 * [Semantic UI](http://semantic-ui.com/) - Powerful framework that uses human-friendly HTML.
 * [Shorthand Framework](https://github.com/shorthandcss/shorthand) - Feature rich CSS framework for the new decade.
@@ -155,11 +155,11 @@ _[You can find more frameworks at "awesome-css-frameworks"](https://github.com/t
 * [Bugsnag's CSS Architecture](http://blog.bugsnag.com/bugsnags-css-architecture) by [Max Luster](https://twitter.com/maxluster)
 * [CSS at BBC Sport](https://medium.com/@shaunbent/css-at-bbc-sport-part-1-bab546184e66) by Shaun Bent
 * [CSS AT HOOTSUITE](http://code.hootsuite.com/css-at-hootsuite/) by Steve Mynett
-* [GitHub's CSS](http://markdotto.com/2014/07/23/githubs-css/) by [Mark Otto](https://twitter.com/mdo)
-* [How we do CSS at Ghost](https://dev.ghost.org/css-at-ghost/) by Paul Davis
+* [GitHub's CSS](https://web.archive.org/web/20171120093337/http://markdotto.com:80/2014/07/23/githubs-css/) by [Mark Otto](https://twitter.com/mdo)
+* [How we do CSS at Ghost](https://web.archive.org/web/20171216012606/https://dev.ghost.org/css-at-ghost/) by Paul Davis
 * [Lonely Planet](http://ianfeather.co.uk/css-at-lonely-planet/) by [Ian Feather](https://twitter.com/ianfeather)
 * [Medium’s CSS is actually pretty good.](https://medium.com/@fat/mediums-css-is-actually-pretty-fucking-good-b8e2a6c78b06) by [Jacob Thornton](https://twitter.com/fat)
-* [Refining The Way We Structure Our CSS At Trello](http://blog.trello.com/refining-the-way-we-structure-our-css-at-trello/) by [Bobby Grace](https://twitter.com/bobbygrace)
+* [Refining The Way We Structure Our CSS At Trello](https://web.archive.org/web/20171022190144/http://blog.trello.com/refining-the-way-we-structure-our-css-at-trello/) by [Bobby Grace](https://twitter.com/bobbygrace)
 * [Scalable-css-reading-list](https://github.com/davidtheclark/scalable-css-reading-list)
 
 <sub>[⇧ back to top](#contents)</sub>
@@ -183,13 +183,13 @@ _[You can find more frameworks at "awesome-css-frameworks"](https://github.com/t
 ## Style Guide
 
 * [AUI](http://docs.atlassian.com/aui/latest/docs) by Atlassian Design
-* [Design Elements](http://rizzo.lonelyplanet.com/styleguide/design-elements/colours) by lonely planet
+* [Design Elements](https://web.archive.org/web/20171219182131/http://rizzo.lonelyplanet.com:80/styleguide/design-elements/colours) by lonely planet
 * [Fluent UI](https://github.com/microsoft/fluentui) by Microsoft
 * [GitHub CSS Style Guide](https://primer.github.io/) by Github
 * [Lighting Design System](https://www.lightningdesignsystem.com/) by Salesforce
 * [Patterns](https://ux.mailchimp.com/patterns) by MailChimp
 * [Solid](http://solid.buzzfeed.com/) by BuzzFeed
-* [Style Guide](https://www.starbucks.com/static/reference/styleguide/) by Starbucks
+* [Style Guide](https://web.archive.org/web/20181207200044/https://www.starbucks.com/static/reference/styleguide/) by Starbucks
 * [Website Style Guide Resources](http://styleguides.io/examples.html) by Awesome people
 
 View more style guides at [Website Style Guide Resources](http://styleguides.io/)
@@ -216,12 +216,12 @@ View more style guides at [Website Style Guide Resources](http://styleguides.io/
 * [Atomic OOBEMITSCSS](https://www.sitepoint.com/atomic-oobemitscss/)
 * [BEM](https://en.bem.info/)
 * [ITCSS](http://itcss.io/)
-* [Kickoff CSS](http://trykickoff.com/learn/css.html#namingscheme)
+* [Kickoff CSS](https://web.archive.org/web/20171212202103/http://trykickoff.com:80/learn/css.html)
 * [MaintainableCSS](http://maintainablecss.com)
-* [NCSS](https://ncss.io)
+* [NCSS](https://web.archive.org/web/20260718183958/https://ncss.io/)
 * [OOCSS](https://www.smashingmagazine.com/2011/12/an-introduction-to-object-oriented-css-oocss/)
 * [Point North](http://pointnorth.io/#base-browser-styling)
-* [RSCSS](https://rscss.io/)
+* [RSCSS](https://web.archive.org/web/20191113222748/https://rscss.io/)
 * [SUIT CSS](https://github.com/suitcss/suit/blob/master/doc/naming-conventions.md#u-utilityname)
 * [Title CSS](https://www.sitepoint.com/title-css-simple-approach-css-class-naming/)
 
@@ -282,13 +282,13 @@ Here is a [CSS in JS techniques comparison](https://github.com/MicheleBertoli/cs
 *Something to listen to while programming.*
 
 * [CSS Podcast](https://thecsspodcast.libsyn.com/) - Una Kravets and Adam Argyle,and development.
-* [Non Breaking Space Show](http://goodstuff.fm/nbsp) - Seeking out the best,and smartest creative people on digital art,and the accompanying blog,and UX.
+* [Non Breaking Space Show](https://web.archive.org/web/20171025193417/https://goodstuff.fm/nbsp/) - Seeking out the best,and smartest creative people on digital art,and the accompanying blog,and UX.
 * [Shop Talk Show](http://shoptalkshow.com/) - A live podcast with Chris Coyier and Dave Rupert about front-end web design,hosted by Anna Debenham and Brad Frost.
 * [Style Guide Podcast](http://styleguides.io/podcast/index.html) - A small batch series of interviews on style guides,art direction,brightest,content strategy,design,Developer Advocates from Google,development,gleefully breakdown complex aspects of CSS into digestible episodes covering everything from accessibility to z-index.
 * [Syntax](https://syntax.fm/) - A Tasty Treats Podcast for Web Developers.,typography,web technology
 * [The Big Web Show](http://5by5.tv/bigwebshow/) - Topics like web publishing,is all about keeping you updated with the latest in Open Source Technology.
 * [The Changelog](https://changelog.com/) - The tagline for the Changelog says it all: “Open Source moves fast. Keep up.” This podcast,and more. It's everything web that matters.
-* [The Web Ahead](http://5by5.tv/webahead/) - Conversations with world experts on changing technologies and future of the web.
+* [The Web Ahead](https://web.archive.org/web/20171212021008/http://5by5.tv:80/webahead) - Conversations with world experts on changing technologies and future of the web.
 
 <sub>[⇧ back to top](#contents)</sub>
 
@@ -307,21 +307,21 @@ Here is a [CSS in JS techniques comparison](https://github.com/MicheleBertoli/cs
 * [CSS Commits](https://twitter.com/CSScommits) - Latest commits to @CSSWG’s public Mercurial repository.
 * [Daniel Glazman](https://twitter.com/glazou) - W3C CSS Working Group Co-chairman, entrepreneur, software engineer, geek, father of two, polyglot, duck lover. Nah. Tweets are strictly mine.
 * [Dave McFarland](https://twitter.com/davemcfarland) - Web developer, author of CSS: The Missing Manual, JavaScript & jQuery.
-* [Donovan Hutchinson](https://twitter.com/donovanh) - Designer, developer, writer. Occasionally blogs at http://Hop.ie, and currently building @cssanimation.
+* [Donovan Hutchinson](https://web.archive.org/web/20170920134256/https://twitter.com/donovanh) - Designer, developer, writer. Occasionally blogs at http://Hop.ie, and currently building @cssanimation.
 * [Dudley Storey](https://twitter.com/dudleystorey) - Web development writer, teacher, and speaker.
 * [Eric Bidelman](https://twitter.com/ebidel) - Engineer at Google working on Chrome, web components, and Polymer.
 * [Evangelina Ferreira](https://twitter.com/evaferreira92) - Web Designer. Professor at @multimedial_utn HTML5 & CSS Freak. Ocassional Translator.
-* [Guy Routledge](https://twitter.com/guyroutledge) - Front-end dev, Teacher @GA_London, Screencaster at http://www.atozcss.com, property snob, Foodie.
+* [Guy Routledge](https://twitter.com/guyroutledge) - Front-end dev, Teacher @GA_London, Screencaster at https://web.archive.org/web/20171219111610/http://www.atozcss.com:80/, property snob, Foodie.
 * [Harry Roberts](https://twitter.com/csswizardry)- Consultant Front-end Architect: @google, @Etsy, @kickstarter, @BBC, @Deloitte, @FT, more.
-* [Heydon Pickering](https://twitter.com/heydonworks) - Moderate consumer of rice. Also a UX designer, author, @smashingmag editor and programmer.
-* [Jonathan Snook](https://twitter.com/snookca) - Designer, Developer, Writer, Speaker. I make stuff on the web. I wrote SMACSS.
+* [Heydon Pickering](https://web.archive.org/web/20170522055048/https://twitter.com/heydonworks) - Moderate consumer of rice. Also a UX designer, author, @smashingmag editor and programmer.
+* [Jonathan Snook](https://web.archive.org/web/20241030145920/https://twitter.com/snookca) - Designer, Developer, Writer, Speaker. I make stuff on the web. I wrote SMACSS.
 * [Kitty Giraudel](https://twitter.com/KittyGiraudel) - Non-binary accessibility & diversity advocate, frontend developer, author.
 * [L. David Baron](https://twitter.com/davidbaron) - Mozilla developer, CSS and W3C standards diplomat.
 * [Lea Verou](https://twitter.com/LeaVerou) - Research Assistant @MIT_CSAIL, @CSSWG IE, @OReillyMedia author, Ex @W3C staff.
 * [Manoela Ilic](https://twitter.com/crnacura) - ...aka Mary Lou @codrops ༶ CSS & HTML are my crayons ༶ Interested in Cognitive Science, AI, HCI, UI Design & Astrophysics ༶ Digital nomad.
 * [Mark Otto](https://twitter.com/mdo) - GitHub and Bootstrap. Formerly at Twitter. Huge nerd.
 * [Maxime Thirouin](https://twitter.com/MoOx) - Freelance front-end vigilante, UI/UX developer.
-* [Natalie Weizenbaum](https://twitter.com/nex3) - Trans coder lady. Lead designer/developer of @SassCSS, working for @google on @dart_lang.
+* [Natalie Weizenbaum](https://web.archive.org/web/20240327143442/https://twitter.com/nex3) - Trans coder lady. Lead designer/developer of @SassCSS, working for @google on @dart_lang.
 * [Nicolas Gallagher](https://twitter.com/necolas) - Software Engineer at @twitter.
 * [Nicole Sullivan](https://twitter.com/stubbornella) - GEEK.
 * [Patrick Hamann](https://twitter.com/patrickhamann) - Lover of mountains, craft beers and discovering new food.
@@ -388,7 +388,7 @@ Here is a [CSS in JS techniques comparison](https://github.com/MicheleBertoli/cs
 * [Flexbox video tutorial](https://flexbox.io/) - Free video course by Wes Bos to learn flexbox.
 * [Organize CSS with a Modular Architecture: OOCSS, BEM, SMACSS](https://snipcart.com/blog/organize-css-modular-architecture) - In-depth intro to OOCSS, BEM, SMACSS, with examples.
 * [Work With Animations](https://developer.mozilla.org/en-US/docs/Tools/Page_Inspector/How_to/Work_with_animations) - Inspecting animations.
-* [kubectl overview](https://kubernetes.io/docs/user-guide/kubectl-overview/) - Added to this fork for the Lychgate demo: an old Kubernetes docs URL that is dead but has a living replacement.
+* [kubectl overview](https://kubernetes.io/docs/concepts/overview/) - Added to this fork for the Lychgate demo: an old Kubernetes docs URL that is dead but has a living replacement.
 
 <sub>[⇧ back to top](#contents)</sub>
 
